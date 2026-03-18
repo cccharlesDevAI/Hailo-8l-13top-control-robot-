@@ -1,0 +1,7 @@
+{
+  "name": "RoboControl AI Pi5 Edition",
+  "description": "Interface de contrôle robotique temps réel optimisée pour Raspberry Pi 5 et Hailo-8L avec support Picamera2.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
